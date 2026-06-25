@@ -1,0 +1,51 @@
+======================================================================
+  DATA CLEANING REPORT
+  ==================================================================
+
+  Raw Dataset Shape:      60 rows × 15 columns
+  Cleaned Dataset Shape:  58 rows × 19 columns
+  Rows Removed:           2
+  Columns Added:          4
+
+  OPERATIONS PERFORMED:
+  ----------------------------------------
+  1. Removed exact & near-duplicate records
+  2. Imputed missing Ship_Date (median shipping time)
+  3. Imputed missing Customer_Rating (median value)
+  4. Detected & capped outliers using IQR method
+  5. Fixed negative Total_Amount values
+  6. Recalculated mismatched Total_Amount (Qty × Price)
+  7. Converted data types (dates, integers)
+  8. Trimmed whitespace from text columns
+  9. Added derived features: Order_Month, Order_DayOfWeek,
+     Shipping_Days, Net_Amount
+
+  FINAL DATA QUALITY:
+  ----------------------------------------
+  Missing Values:   6
+  Duplicate Rows:   0
+  Negative Amounts: 0
+
+  CLEANED DATASET COLUMNS:
+  ----------------------------------------
+    Order_ID                  (int64)
+    Customer_Name             (str)
+    Product_Category          (str)
+    Product_Name              (str)
+    Quantity                  (int64)
+    Unit_Price                (float64)
+    Total_Amount              (float64)
+    Order_Date                (datetime64[us])
+    Ship_Date                 (datetime64[us])
+    Region                    (str)
+    City                      (str)
+    Payment_Method            (str)
+    Customer_Rating           (float64)
+    Discount_Pct              (float64)
+    Shipping_Cost             (float64)
+    Order_Month               (str)
+    Order_DayOfWeek           (str)
+    Shipping_Days             (int64)
+    Net_Amount                (float64)
+
+======================================================================

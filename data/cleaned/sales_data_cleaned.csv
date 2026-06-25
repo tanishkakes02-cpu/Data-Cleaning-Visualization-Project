@@ -1,0 +1,59 @@
+Order_ID,Customer_Name,Product_Category,Product_Name,Quantity,Unit_Price,Total_Amount,Order_Date,Ship_Date,Region,City,Payment_Method,Customer_Rating,Discount_Pct,Shipping_Cost,Order_Month,Order_DayOfWeek,Shipping_Days,Net_Amount
+1001,Rahul Sharma,Electronics,Wireless Mouse,2,599.0,1198.0,2024-01-05,2024-01-08,North,Delhi,Credit Card,4.5,5.0,50.0,January,Friday,3,1188.1
+1002,Priya Patel,Clothing,Cotton T-Shirt,3,499.0,1497.0,2024-01-07,2024-01-10,West,Mumbai,UPI,4.2,10.0,40.0,January,Sunday,3,1387.3
+1003,Amit Kumar,Electronics,USB Cable,4,199.0,796.0,2024-01-08,2024-01-11,North,Lucknow,Debit Card,3.8,0.0,30.0,January,Monday,3,826.0
+1004,Sneha Gupta,Books,Python Programming,1,850.0,850.0,2024-01-10,2024-01-13,South,Chennai,Credit Card,4.7,15.0,25.0,January,Wednesday,3,747.5
+1005,Ravi Verma,Electronics,Bluetooth Speaker,1,2499.0,2499.0,2024-01-12,2024-01-15,East,Kolkata,UPI,,0.0,60.0,January,Friday,3,2559.0
+1006,Anjali Singh,Clothing,Denim Jeans,2,1299.0,2598.0,2024-01-14,2024-01-17,North,Delhi,Credit Card,4.0,5.0,45.0,January,Sunday,3,2513.1
+1007,Vikram Reddy,Home & Kitchen,Mixer Grinder,1,3500.0,3500.0,2024-01-15,2024-01-19,South,Hyderabad,Debit Card,4.6,10.0,80.0,January,Monday,4,3230.0
+1008,Pooja Mehta,Electronics,Earphones,3,799.0,2397.0,2024-01-17,2024-01-20,West,Pune,UPI,3.5,0.0,35.0,January,Wednesday,3,2432.0
+1009,Suresh Nair,Books,Data Science Handbook,2,1200.0,2400.0,2024-01-18,2024-01-21,South,Kochi,Credit Card,4.8,20.0,30.0,January,Thursday,3,1950.0
+1010,Deepika Iyer,Clothing,Silk Saree,1,5999.0,5999.0,2024-01-20,2024-01-24,South,Bangalore,UPI,4.9,5.0,55.0,January,Saturday,4,5754.05
+1012,Manish Tiwari,Home & Kitchen,Water Purifier,1,7420.375,7420.375,2024-01-22,2024-01-25,North,Jaipur,Debit Card,4.3,10.0,100.0,January,Monday,3,6778.337500000001
+1013,Neha Kapoor,Clothing,Winter Jacket,1,2999.0,2999.0,2024-01-23,2024-01-27,North,Chandigarh,Credit Card,,0.0,70.0,January,Tuesday,4,3069.0
+1014,Arjun Das,Electronics,Power Bank,2,1499.0,2998.0,2024-01-25,2024-01-28,East,Kolkata,UPI,4.1,5.0,40.0,January,Thursday,3,2888.1
+1015,Kavita Joshi,Books,Machine Learning A-Z,1,1500.0,1500.0,2024-01-26,2024-01-29,West,Ahmedabad,Debit Card,4.4,15.0,25.0,January,Friday,3,1300.0
+1016,Rohan Malhotra,Electronics,Laptop Stand,1,1899.0,1899.0,2024-01-28,2024-02-01,North,Delhi,Credit Card,3.9,0.0,50.0,January,Sunday,4,1949.0
+1017,Tanvi Shah,Home & Kitchen,Iron Box,1,1599.0,1599.0,2024-01-29,2024-02-01,West,Mumbai,UPI,4.0,10.0,45.0,January,Monday,3,1484.1000000000001
+1018,Siddharth Rao,Clothing,Formal Shirt,2,1199.0,2398.0,2024-02-01,2024-02-04,South,Bangalore,Credit Card,4.3,5.0,40.0,February,Thursday,3,2318.1
+1019,Aisha Khan,Books,AI for Everyone,3,699.0,2097.0,2024-02-03,2024-02-06,West,Mumbai,UPI,4.6,0.0,30.0,February,Saturday,3,2127.0
+1020,Karthik Menon,Electronics,Webcam HD,1,2199.0,2199.0,2024-02-05,2024-02-08,South,Chennai,Debit Card,4.2,10.0,55.0,February,Monday,3,2034.1000000000001
+1021,Divya Saxena,Clothing,Kurti Set,2,899.0,1798.0,2024-02-06,2024-02-09,North,Lucknow,UPI,3.7,5.0,35.0,February,Tuesday,3,1743.1
+1022,Nikhil Bhatt,Home & Kitchen,Toaster,1,1299.0,1299.0,2024-02-08,2024-02-12,West,Surat,Credit Card,4.1,0.0,40.0,February,Thursday,4,1339.0
+1023,Rekha Nair,Books,Statistics for DS,1,950.0,950.0,2024-02-09,2024-02-12,South,Kochi,Debit Card,4.5,20.0,25.0,February,Friday,3,785.0
+1024,Vivek Chauhan,Electronics,Gaming Mouse,1,3499.0,3499.0,2024-02-11,2024-02-14,North,Delhi,Credit Card,4.8,5.0,50.0,February,Sunday,3,3374.0499999999997
+1025,Meera Krishnan,Clothing,Leggings,4,399.0,1596.0,2024-02-12,2024-02-15,South,Hyderabad,UPI,,10.0,30.0,February,Monday,3,1466.4
+1026,Raj Patil,Electronics,USB Hub,3,699.0,2097.0,2024-02-14,2024-02-17,West,Pune,Debit Card,3.6,0.0,35.0,February,Wednesday,3,2132.0
+1027,Sunita Devi,Home & Kitchen,Pressure Cooker,1,2499.0,2499.0,2024-02-15,2024-02-19,East,Patna,UPI,4.4,10.0,65.0,February,Thursday,4,2314.1
+1028,Anand Pillai,Books,Deep Learning,2,1800.0,3600.0,2024-02-17,2024-02-20,South,Trivandrum,Credit Card,4.7,15.0,30.0,February,Saturday,3,3090.0
+1029,Ritika Agarwal,Clothing,Palazzo Pants,2,799.0,1598.0,2024-02-18,2024-02-21,North,Jaipur,UPI,4.0,5.0,35.0,February,Sunday,3,1553.1
+1030,Gaurav Mishra,Electronics,Monitor 24 inch,1,7420.375,7420.375,2024-02-20,2024-02-24,North,Delhi,Credit Card,4.9,10.0,105.0,February,Tuesday,4,6783.337500000001
+1031,Pallavi Deshmukh,Home & Kitchen,Blender,1,1899.0,1899.0,2024-02-22,2024-02-25,West,Nagpur,Debit Card,4.2,0.0,50.0,February,Thursday,3,1949.0
+1032,Tarun Bhatia,Electronics,Keyboard Mechanical,1,4599.0,4599.0,2024-02-23,2024-02-27,North,Chandigarh,Credit Card,,5.0,60.0,February,Friday,4,4429.05
+1033,Isha Sinha,Clothing,Hoodie,1,1599.0,1599.0,2024-02-25,2024-02-28,East,Ranchi,UPI,4.3,10.0,45.0,February,Sunday,3,1484.1000000000001
+1034,Mohan Pillai,Books,NLP with Python,1,1100.0,1100.0,2024-02-26,2024-03-01,South,Kochi,Debit Card,4.5,0.0,25.0,February,Monday,4,1125.0
+1035,Varun Khanna,Electronics,Smart Watch,1,7420.375,7420.375,2024-02-28,2024-03-03,North,Delhi,Credit Card,4.7,15.0,70.0,February,Wednesday,4,6377.318749999999
+1036,Shruti Pandey,Clothing,Ethnic Dress,1,3499.0,3499.0,2024-03-01,2024-03-04,North,Lucknow,UPI,4.1,5.0,55.0,March,Friday,3,3379.0499999999997
+1037,Ajay Thakur,Home & Kitchen,Air Fryer,1,5999.0,5999.0,2024-03-02,2024-03-06,West,Mumbai,Credit Card,4.8,10.0,90.0,March,Saturday,4,5489.1
+1038,Nandini Rao,Books,Computer Vision,2,1350.0,2700.0,2024-03-04,2024-03-07,South,Bangalore,Debit Card,4.6,20.0,30.0,March,Monday,3,2190.0
+1039,Pankaj Dubey,Electronics,Pen Drive 64GB,4,499.0,1996.0,2024-03-05,2024-03-08,East,Kolkata,UPI,3.4,0.0,25.0,March,Tuesday,3,2021.0
+1040,Jaya Lakshmi,Clothing,Churidar Set,2,1199.0,2398.0,2024-03-07,2024-03-10,South,Hyderabad,Credit Card,4.2,5.0,40.0,March,Thursday,3,2318.1
+1041,Harish Jain,Home & Kitchen,Microwave Oven,1,7420.375,7420.375,2024-03-08,2024-03-12,West,Ahmedabad,Debit Card,4.5,10.0,105.0,March,Friday,4,6783.337500000001
+1042,Swati Kulkarni,Electronics,Router WiFi,1,1999.0,1999.0,2024-03-10,2024-03-13,West,Pune,UPI,,5.0,45.0,March,Sunday,3,1944.05
+1043,Dhruv Soni,Books,Web Dev Bootcamp,1,799.0,799.0,2024-03-11,2024-03-14,West,Surat,Credit Card,4.3,0.0,25.0,March,Monday,3,824.0
+1044,Lata Menon,Clothing,Anarkali Suit,1,2799.0,2799.0,2024-03-13,2024-03-16,South,Chennai,UPI,4.4,10.0,50.0,March,Wednesday,3,2569.1
+1045,Abhishek Yadav,Electronics,SSD 512GB,1,4999.0,4999.0,2024-03-15,2024-03-18,North,Delhi,Credit Card,4.8,15.0,55.0,March,Friday,3,4304.15
+1046,Priyanka Das,Home & Kitchen,Vacuum Cleaner,1,6999.0,6999.0,2024-03-16,2024-03-19,East,Kolkata,Debit Card,4.6,10.0,100.0,March,Saturday,3,6399.1
+1047,Sameer Malik,Clothing,Track Pants,3,699.0,2097.0,2024-03-18,2024-03-21,North,Jaipur,UPI,3.9,5.0,35.0,March,Monday,3,2027.1499999999999
+1048,Ananya Bose,Books,Blockchain Basics,1,650.0,650.0,2024-03-19,2024-03-22,East,Kolkata,Credit Card,4.1,0.0,25.0,March,Tuesday,3,675.0
+1049,Manoj Kumar,Electronics,Tablet 10 inch,1,7420.375,7420.375,2024-03-21,2024-03-25,South,Bangalore,Debit Card,4.9,10.0,80.0,March,Thursday,4,6758.337500000001
+1050,Geeta Sharma,Home & Kitchen,Induction Cooktop,1,2999.0,2999.0,2024-03-22,2024-03-26,North,Delhi,UPI,4.3,5.0,60.0,March,Friday,4,2909.0499999999997
+1051,Vishal Rana,Electronics,Webcam HD,1,2199.0,2199.0,2024-03-22,2024-03-25,West,Pune,Credit Card,4.0,0.0,55.0,March,Friday,3,2254.0
+1052,Madhuri Dixit,Clothing,Designer Saree,1,7420.375,7420.375,2024-03-24,2024-03-28,West,Mumbai,UPI,4.7,5.0,65.0,March,Sunday,4,7114.35625
+1054,Naveen Reddy,Home & Kitchen,Coffee Maker,1,4500.0,4500.0,2024-03-26,2024-03-29,South,Hyderabad,Debit Card,4.5,10.0,75.0,March,Tuesday,3,4125.0
+1055,Rashmi Jha,Books,Cyber Security 101,2,750.0,1500.0,2024-03-27,2024-03-30,East,Patna,UPI,,0.0,30.0,March,Wednesday,3,1530.0
+1056,Ashok Garg,Electronics,Monitor 24 inch,1,7420.375,7420.375,2024-03-28,2024-04-01,North,Chandigarh,Credit Card,4.9,10.0,105.0,March,Thursday,4,6783.337500000001
+1057,Bhavna Mehta,Clothing,Silk Dupatta,2,1499.0,2998.0,2024-03-30,2024-04-02,West,Ahmedabad,Debit Card,4.2,5.0,40.0,March,Saturday,3,2888.1
+1058,Chandan Roy,Home & Kitchen,Electric Kettle,1,999.0,999.0,2024-04-01,2024-04-04,East,Kolkata,UPI,3.8,0.0,30.0,April,Monday,3,1029.0
+1059,Disha Patni,Electronics,Wireless Charger,2,1299.0,2598.0,2024-04-02,2024-04-05,West,Mumbai,Credit Card,4.4,10.0,40.0,April,Tuesday,3,2378.2000000000003
+1060,Esha Reddy,Books,R Programming,1,880.0,880.0,2024-04-04,2024-04-07,South,Chennai,Debit Card,4.3,15.0,25.0,April,Thursday,3,773.0
